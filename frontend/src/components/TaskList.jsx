@@ -103,7 +103,7 @@ const TaskList = ({ onEdit }) => {
                                         </button>
                                     )}
 
-                                    {task.status !== 'archived' && (
+                                    {task.status !== 'archived' && task.status !== 'active' &&(
                                         <button onClick={() => onEdit(task)} className="btn-icon" title="Edit Task">
                                             <Edit size={18} />
                                         </button>

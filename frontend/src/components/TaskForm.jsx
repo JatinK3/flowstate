@@ -20,7 +20,8 @@ const TaskForm = ({ task, onSuccess, onCancel }) => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        const data = { title, description, status };
+        // Status is managed via specific actions, not this form
+        const data = { title, description };
         try {
             if (task) {
                 await updateTask(task.id, data);
@@ -55,17 +56,6 @@ const TaskForm = ({ task, onSuccess, onCancel }) => {
                         required
                     />
                 </div>
-                {task && (
-                    <div className="form-group">
-                        <label>Status</label>
-                        <select value={status} onChange={(e) => setStatus(e.target.value)}>
-                            <option value="draft">Draft</option>
-                            <option value="active">Active</option>
-                            <option value="completed">Completed</option>
-                            <option value="archived">Archived</option>
-                        </select>
-                    </div>
-                )}
                 <div className="form-actions">
                     <button type="submit" className="btn-primary">Save</button>
                     <button type="button" onClick={onCancel} className="btn-secondary">Cancel</button>

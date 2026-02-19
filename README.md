@@ -71,11 +71,10 @@ In the interest of transparency and focusing on the core deterministic engine, t
 ### 1. Backend Setup
 #### Using `uv` (Recommended)
 ```bash
-cd backend
-uv venv .venv
+uv sync
 source .venv/bin/activate
-uv pip install -r requirements.txt
 ```
+Run from the repo root (where `pyproject.toml` and `uv.lock` live).
 
 #### Using Standard pip
 ```bash
@@ -91,6 +90,7 @@ POSTGRES_DB_URI=postgresql://user:password@localhost:5432/task_db
 ```
 **Run Server**:
 ```bash
+cd backend
 python3 main.py
 ```
 
