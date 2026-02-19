@@ -109,3 +109,9 @@ OR
 ```bash
 python3 -m unittest -v backend/tests/test_tasks.py
 ```
+
+## Walkthrough Video
+
+A 16-minute walkthrough explaining architecture, business rules, verification strategy, invariants:
+
+[[Walkthrough Video Link](https://drive.google.com/file/d/1RjwFn8UwFXmqYPABr5ICtiKXIeqCNMe1/view?usp=drive_link)]
